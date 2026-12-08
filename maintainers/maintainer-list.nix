@@ -4555,6 +4555,12 @@
     githubId = 17603372;
     name = "Vilem Liepelt";
   };
+  bugsaplenty = {
+    email = "cryptmold@proton.me";
+    github = "BugsAplenty";
+    githubId = 28706245;
+    name = "Michael Neiman";
+  };
   bugworm = {
     email = "bugworm@zoho.com";
     github = "bugworm";
@@ -12128,7 +12134,8 @@
   };
   husjon = {
     name = "Jon Erling Hustadnes";
-    email = "jonerling.hustadnes+nixpkgs@proton.me";
+    email = "git@husjon.io";
+    matrix = "@husjon:matrix.org";
     github = "husjon";
     githubId = 554229;
   };
@@ -17107,6 +17114,11 @@
     githubId = 263230236;
     name = "Lila Hummel";
   };
+  lildojd = {
+    github = "LilDojd";
+    githubId = 37330594;
+    name = "George";
+  };
   lilioid = {
     name = "Lilly";
     email = "li@lly.sh";
@@ -18890,6 +18902,17 @@
     github = "max-privatevoid";
     githubId = 55053574;
     name = "Max Headroom";
+  };
+  Max-42 = {
+    email = "max@dyren.de";
+    github = "Max-42";
+    githubId = 68824507;
+    name = "Max";
+    keys = [
+      {
+        fingerprint = "0552 A9FB 08D4 CA34 4D5F 3CC0 9435 AEC8 D364 23C0";
+      }
+    ];
   };
   max-amb = {
     email = "max_a@e.email";
@@ -22764,6 +22787,12 @@
     githubId = 19862;
     name = "KJ Ørbekk";
   };
+  orbsa = {
+    email = "mail@ericbell.dev";
+    github = "orbsa";
+    githubId = 9121811;
+    name = "Eric Bell";
+  };
   orhun = {
     email = "orhunparmaksiz@gmail.com";
     github = "orhun";
@@ -24802,6 +24831,12 @@
     githubId = 16365952;
     name = "Rin";
     keys = [ { fingerprint = "476A F55D 6378 F878 0709  848A 18F9 F516 1CC0 576C"; } ];
+  };
+  r1w1s1 = {
+    email = "ricardsonwilliams@gmail.com";
+    github = "r1w1s1";
+    githubId = 9008753;
+    name = "Ricardson Williams";
   };
   r3dl3g = {
     email = "redleg@rothfuss-web.de";
@@ -31720,6 +31755,13 @@
     github = "vntsuyo";
     githubId = 209139160;
     name = "VnPower";
+  };
+  vo1dsh4d0w = {
+    email = "filipmyslinski2006@gmail.com";
+    github = "Vo1dSh4d0w";
+    githubId = 97691234;
+    name = "Filip Myslinski";
+    keys = [ { fingerprint = "B597 ADEF D7C5 86E2 8B2C  B32B 4A9B F48F F826 4B8D"; } ];
   };
   vog = {
     email = "v@njh.eu";
