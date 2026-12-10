@@ -34,16 +34,16 @@ let
 
   hash =
     {
-      x86_64-linux = "sha256-sRFaerqplXCV1d9eg1yr01hTymC38UKwZ7MyoMnCICg=";
-      aarch64-linux = "sha256-2nMyKFcukDEDGlJqKlSKC8Ea0iZ9Qmj04nYhc6UgTDQ=";
-      aarch64-darwin = "sha256-FR/9tsqDsgHqMxwdH7AIFhzjnUPsA1I5fzRHqEQ5BoQ=";
-      armv7l-linux = "sha256-JZ1+q9+iZyvbiYnZHBHacWD3RJ0qX2O2nMeBkyqpgn0=";
+      x86_64-linux = "sha256-7smy/vfyAuqWTCn0rSegkl9ZgOS5kyIHplVc2HVmEQU=";
+      aarch64-linux = "sha256-Wro8LRO+NwDwtp4zRo1jub6OzNHiO1t9TcsxYjibGFg=";
+      aarch64-darwin = "sha256-MakN3v5oqV62Fkqm406fy/Vlyg/VAPkTX8hWKf8aijM=";
+      armv7l-linux = "sha256-JEiDAL4bAFehxjGnOZHg2q3yqHKud/Xk3R2hJPzP62U=";
     }
     .${system} or throwSystem;
 
   # Please backport all compatible updates to the stable release.
   # This is important for the extension ecosystem.
-  version = "1.149.1";
+  version = "1.150.0";
 
   # The update server (update.code.visualstudio.com) expects the version path
   # segment in X.Y.Z form, so we normalize X.Y to X.Y.0 (e.g. "1.110" → "1.110.0").
@@ -51,7 +51,7 @@ let
   downloadVersion = lib.versions.pad 3 version;
 
   # This is used for VS Code - Remote SSH test
-  rev = "b26542a094470aaf60ce086474e7ff20588b3d0f";
+  rev = "c1c08d4bc39acf595a956a93846b9cd257d466af";
   longName = "Visual Studio Code" + lib.optionalString isInsiders " - Insiders";
 in
 buildVscode {
@@ -85,7 +85,7 @@ buildVscode {
     src = fetchurl {
       name = "vscode-server-${rev}.tar.gz";
       url = "https://update.code.visualstudio.com/commit:${rev}/server-linux-x64/stable";
-      hash = "sha256-Sb6NS1pizW5DrVGhaQDuz5C2MMAtt55GfIi0Tf86Ds0=";
+      hash = "sha256-6XgNoOUxh7dUkIUCw8ugGNmyVswk64bfYQeZxlnWaVo=";
     };
     stdenv = stdenvNoCC;
   };
