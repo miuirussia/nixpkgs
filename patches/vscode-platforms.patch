@@ -1,0 +1,27 @@
+diff --git a/pkgs/applications/editors/vscode/vscode.nix b/pkgs/applications/editors/vscode/vscode.nix
+--- a/pkgs/applications/editors/vscode/vscode.nix
++++ b/pkgs/applications/editors/vscode/vscode.nix
+@@ -26,7 +26,6 @@
+       x86_64-linux = "linux-x64";
+       aarch64-linux = "linux-arm64";
+       aarch64-darwin = "darwin-arm64";
+-      armv7l-linux = "linux-armhf";
+     }
+     .${system} or throwSystem;
+
+@@ -37,7 +36,6 @@
+       x86_64-linux = "sha256-7smy/vfyAuqWTCn0rSegkl9ZgOS5kyIHplVc2HVmEQU=";
+       aarch64-linux = "sha256-Wro8LRO+NwDwtp4zRo1jub6OzNHiO1t9TcsxYjibGFg=";
+       aarch64-darwin = "sha256-MakN3v5oqV62Fkqm406fy/Vlyg/VAPkTX8hWKf8aijM=";
+-      armv7l-linux = "sha256-JEiDAL4bAFehxjGnOZHg2q3yqHKud/Xk3R2hJPzP62U=";
+     }
+     .${system} or throwSystem;
+
+@@ -136,7 +134,6 @@
+       "x86_64-linux"
+       "aarch64-darwin"
+       "aarch64-linux"
+-      "armv7l-linux"
+     ];
+   };
+ }
